@@ -4,7 +4,7 @@ body { margin: 0; color: #222; background: #fff; }
 
 .page { width: min(100% - 32px, 580px); margin: 32px auto; }
 
-.profile { border: 1px solid #ddd; padding: 20px; }
+.profile { padding: 20px; }
 
 .profile-header { display: flex; align-items: center; gap: 16px; }
 
@@ -39,6 +39,20 @@ button { cursor: pointer; padding: 6px 10px; font: inherit; }
 .friend span { min-width: 0; overflow-wrap: anywhere; }
 
 .friend button { flex: none; }
+
+.follow-button { border: 1px solid #777; border-radius: 2px; background: #f5f5f5; color: #222; transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease; }
+
+.follow-button.is-following { background: #e8e8e8; border-color: #555; }
+
+.follow-button:hover { background: #dedede; }
+
+.follow-button:active { transform: scale(0.96); }
+
+.follow-button:focus-visible { outline: 2px solid #222; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .follow-button { transition: none; }
+}
 
 @media (max-width: 440px) {
   .profile-header { align-items: flex-start; }

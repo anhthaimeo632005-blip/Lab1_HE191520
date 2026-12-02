@@ -1,8 +1,8 @@
 
 
 const studentProfile = {
-  avatar: `${process.env.PUBLIC_URL}/avatar.svg`,
-  fullName: "Loan Do",
+  avatar: `${process.env.PUBLIC_URL}/avatar.png`,
+  fullName: "Lương Trọng Thái",
   studentId: "HE191520",
   className: "BL5_FER202",
   subject: "FER202",
