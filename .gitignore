@@ -1,0 +1,29 @@
+# Thư viện và bản build
+node_modules/
+dist/
+build/
+out/
+.next/
+.nuxt/
+target/
+obj/
+coverage/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.gradle/
+
+# Bí mật — KHÔNG BAO GIỜ đưa lên GitHub
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Rác của máy
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+*.iml

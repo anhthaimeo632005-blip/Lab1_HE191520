@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+
+body { margin: 0; color: #222; background: #fff; }
+
+.page { width: min(100% - 32px, 580px); margin: 32px auto; }
+
+.profile { border: 1px solid #ddd; padding: 20px; }
+
+.profile-header { display: flex; align-items: center; gap: 16px; }
+
+.avatar-wrap { position: relative; flex: none; width: 76px; height: 76px; }
+
+.avatar { width: 76px; height: 76px; }
+
+.status-badge { position: absolute; right: -5px; bottom: 0; padding: 2px 5px; border-radius: 10px; font-size: 11px; color: #fff; }
+
+.status-badge.online { background: #4b8561; }
+
+.status-badge.offline { background: #777; }
+
+h1 { font-size: 24px; margin: 0 0 4px; }
+
+h2 { font-size: 20px; margin: 24px 0 10px; }
+
+p { margin: 8px 0; }
+
+.hobbies { display: flex; flex-wrap: wrap; gap: 8px 16px; list-style: none; padding: 0; }
+
+button { cursor: pointer; padding: 6px 10px; font: inherit; }
+
+.friends { margin-top: 24px; }
+
+.friends h2 { font-size: 28px; font-weight: 500; }
+
+.friends ul { list-style: none; padding: 0; }
+
+.friend { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+
+.friend span { min-width: 0; overflow-wrap: anywhere; }
+
+.friend button { flex: none; }
+
+@media (max-width: 440px) {
+  .profile-header { align-items: flex-start; }
+}
